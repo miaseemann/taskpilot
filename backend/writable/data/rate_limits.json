@@ -1,0 +1,16 @@
+[
+    {
+        "key": "bcc116569a451dc3431934aa7d492f65260c8b64ed5d0fe57e6bc77d6c0408f9",
+        "ip": "169.155.237.48",
+        "path": "/index.php/swagger",
+        "count": 1,
+        "window_start": 1780493234
+    },
+    {
+        "key": "6ea4733824503c4b345e139abe206cd58782523d385f875910a84c2779c73223",
+        "ip": "169.155.237.48",
+        "path": "/index.php/api-docs.json",
+        "count": 1,
+        "window_start": 1780493235
+    }
+]

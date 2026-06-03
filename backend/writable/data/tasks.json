@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "title": "React Native Login bauen",
+        "description": "Login-Screen mit API verbinden xxx",
+        "status": "open",
+        "created_at": "2026-06-02 18:00:00",
+        "updated_at": "2026-06-03 12:20:11"
+    },
+    {
+        "id": 2,
+        "title": "Dashboard erstellen",
+        "description": "Nach Login Dashboard anzeigen",
+        "status": "done",
+        "created_at": "2026-06-02 18:05:00"
+    }
+]

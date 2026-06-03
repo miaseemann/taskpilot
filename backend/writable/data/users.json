@@ -1,0 +1,28 @@
+[
+    {
+        "id": 1,
+        "name": "Mia",
+        "email": "mia@test.de",
+        "password_hash": "$2y$12$aOlqjQ21iGHHRxYt0kM34.fU/xV5rCjR5dGfGY4G62knTsJHyUF2K",
+        "role": "admin",
+        "active": true
+    },
+    {
+        "id": 2,
+        "name": "Demo User",
+        "email": "demo@test.de",
+        "password_hash": "$2y$12$aOlqjQ21iGHHRxYt0kM34.fU/xV5rCjR5dGfGY4G62knTsJHyUF2K",
+        "role": "user",
+        "active": true
+    },
+    {
+        "id": 3,
+        "name": "Mia",
+        "email": "mia@texst.de",
+        "password_hash": "$2y$12$aOlqjQ21iGHHRxYt0kM34.fU/xV5rCjR5dGfGY4G62knTsJHyUF2K",
+        "role": "user",
+        "active": true,
+        "created_at": "2026-06-03 09:59:14",
+        "updated_at": null
+    }
+]

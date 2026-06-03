@@ -1,0 +1,38 @@
+[
+    {
+        "token_hash": "161b53c5c3abba9d911923a4dd9af036e8572d93e78fccc4ac3159378a38b241",
+        "user_id": 1,
+        "role": "admin",
+        "created_at": "2026-06-03 10:01:13",
+        "expires_at": "2026-06-10 10:01:13",
+        "ip": "169.155.237.31",
+        "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2 Safari/605.1.15"
+    },
+    {
+        "token_hash": "0b1936f843929c95e060b7d4d6a120b420a9b0587d441aa03fec08dbf968ee3c",
+        "user_id": 1,
+        "role": "admin",
+        "created_at": "2026-06-03 10:57:26",
+        "expires_at": "2026-06-10 10:57:26",
+        "ip": "169.155.237.31",
+        "user_agent": "Expo/1017756 CFNetwork/3860.500.112 Darwin/25.4.0"
+    },
+    {
+        "token_hash": "1808a6e239bc3c59234d74dcefe2cae48b58ce1b4f45fbcd9e932082ea1bd570",
+        "user_id": 1,
+        "role": "admin",
+        "created_at": "2026-06-03 12:19:06",
+        "expires_at": "2026-06-10 12:19:06",
+        "ip": "169.155.237.50",
+        "user_agent": "Expo/1017756 CFNetwork/3860.500.112 Darwin/25.4.0"
+    },
+    {
+        "token_hash": "05a15b840638b6ad1401940e39140d228794298ce89244cce83387548e7cb510",
+        "user_id": 1,
+        "role": "admin",
+        "created_at": "2026-06-03 12:20:42",
+        "expires_at": "2026-06-10 12:20:42",
+        "ip": "169.155.237.50",
+        "user_agent": "Expo/1017756 CFNetwork/3860.500.112 Darwin/25.4.0"
+    }
+]
